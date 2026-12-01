@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# The same checks `omarchy plugin validate` runs: schema version, required
+# The same checks `sigmaos plugin validate` runs: schema version, required
 # fields, a well-formed id outside the reserved namespace, entry points that
 # are safe relative paths and exist, and no symlinks in the tree. CI runs
 # this on every push; release.yml runs it before it tags and again before it
@@ -23,7 +23,7 @@ for field in id name version kinds entryPoints; do
   jq -e --arg f "$field" 'has($f)' manifest.json >/dev/null
 done
 jq -e '.id | test("^[A-Za-z0-9][A-Za-z0-9._-]*$")' manifest.json
-jq -e '.id | (startswith("omarchy.") | not) and (contains("..") | not)' manifest.json
+jq -e '.id | (startswith("sigmaos.") | not) and (contains("..") | not)' manifest.json
 jq -e '(.kinds | type) == "array" and (.kinds | length) > 0' manifest.json
 jq -e '(.entryPoints | type) == "object"' manifest.json
 jq -e '.barWidget.defaultSection as $s | $s == null or (["left","center","right"] | index($s)) != null' manifest.json

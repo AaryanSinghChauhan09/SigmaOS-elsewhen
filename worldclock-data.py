@@ -107,7 +107,7 @@ def save_cache(data):
 
 
 def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "omarchy-elsewhen/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "sigmaos-elsewhen/1.0"})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
         return json.loads(resp.read().decode("utf-8"))
 

@@ -10,7 +10,7 @@ name: Release
 #   2. push of a `v*` tag (e.g. a tag pushed by a maintainer directly):
 #      `cut` is skipped and `publish` runs against that tag.
 #
-# There is no build step and no packaged asset. omarchy-pkgs builds the
+# There is no build step and no packaged asset. sigmaos-pkgs builds the
 # `elsewhen` package from the tag's source archive
 # (https://github.com/omacom/elsewhen/archive/refs/tags/vX.Y.Z.tar.gz), so
 # the tag itself is the release artifact; the GitHub release only marks it
@@ -233,7 +233,7 @@ jobs:
           fi
 
       - name: Create the GitHub release
-        # No assets: omarchy-pkgs consumes the tag's source archive, so the
+        # No assets: sigmaos-pkgs consumes the tag's source archive, so the
         # tag is the artifact and the release is the signal that it's ready.
         env:
           GH_TOKEN: ${{ github.token }}

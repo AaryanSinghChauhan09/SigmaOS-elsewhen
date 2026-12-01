@@ -34,7 +34,7 @@ fi
 version=$1
 # SemVer-style: major.minor.patch with an optional "-"-introduced pre-release
 # suffix. No leading "v", no "."-introduced suffix and no build metadata, so
-# release.yml's `*-*` prerelease test (and omarchy-pkgs' "latest
+# release.yml's `*-*` prerelease test (and sigmaos-pkgs' "latest
 # non-prerelease" lookup) can't be fooled by a version like "1.2.3.rc1".
 semver_re='^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z][0-9A-Za-z.-]*)?$'
 [[ $version =~ $semver_re ]] || fail "not a semantic version: '$version' (want X.Y.Z or X.Y.Z-pre, no leading v)"
