@@ -12,7 +12,7 @@ name: Release
 #
 # There is no build step and no packaged asset. sigmaos-pkgs builds the
 # `elsewhen` package from the tag's source archive
-# (https://github.com/omacom/elsewhen/archive/refs/tags/vX.Y.Z.tar.gz), so
+# (https://github.com/AaryanSinghChauhan09/elsewhen/archive/refs/tags/vX.Y.Z.tar.gz), so
 # the tag itself is the release artifact; the GitHub release only marks it
 # as published (and, for a `-` version, as a prerelease to be skipped).
 on:
