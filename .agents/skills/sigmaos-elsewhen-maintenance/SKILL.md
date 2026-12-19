@@ -1,6 +1,6 @@
 ---
 name: sigmaos-elsewhen-maintenance
-description: Maintain SigmaOS-elsewhen (sigmaos): Maintain SigmaOS-elsewhen implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-elsewhen (sigmaos): Maintain SigmaOS-elsewhen implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-elsewhen Maintenance & Parity Skill
