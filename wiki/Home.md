@@ -1,6 +1,6 @@
 # SigmaOS-elsewhen
 
-SigmaOS -elsewhen component.
+> Forked from SigmaOS/elsewhen (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
