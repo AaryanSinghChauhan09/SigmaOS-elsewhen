@@ -1,6 +1,6 @@
 [component]
 name = "elsewhen"
-description = "Elsewhen component for SigmaOS"
+description = "A world clock for the SigmaOS shell: a globe in the bar that opens a panel of"
 id = "sigmaos-elsewhen"
 kind = "component"
 license = "GPL-3.0-or-later"
