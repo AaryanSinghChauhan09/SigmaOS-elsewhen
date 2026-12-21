@@ -3,7 +3,7 @@ name = "sigmaos-elsewhen"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-elsewhen"
+description = "A world clock for the SigmaOS shell: a globe in the bar that opens a panel of"
 [[bin]]
 name = "sigmaos-elsewhen"
 path = "src/main.rs"
