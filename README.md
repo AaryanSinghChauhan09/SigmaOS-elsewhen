@@ -1,7 +1,5 @@
 # SigmaOS elsewhen
 
-> Forked from SigmaOS/elsewhen (MIT). See `SIGMAOS_FORK.md`.
-
 A world clock for the SigmaOS shell: a globe in the bar that opens a panel of
 clocks, one row per city, with a spinnable globe behind it.
 
@@ -165,7 +163,6 @@ and quietly wrong for as long as the picker has existed. It took keyboard
 selection to make it obvious, because the highlight says out loud which row you
 chose. `Model.addZone` had always accepted a label; the panel was dropping it on
 the way in.
-
 
 `+ Add a city` opens an inline search over the system's zone list. Clicking a
 result adds it; hovering a row reveals a `×` in its top-right corner to remove

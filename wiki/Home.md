@@ -1,7 +1,5 @@
 # SigmaOS-elsewhen
 
-> Forked from SigmaOS/elsewhen (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-elsewhen` is a SigmaOS component repository. It follows the fleet-wide
