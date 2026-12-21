@@ -1,6 +1,6 @@
 [component]
 name = "elsewhen"
-description = "> Forked from SigmaOS/elsewhen (MIT). See `SIGMAOS_FORK.md`"
+description = "Elsewhen component for SigmaOS"
 id = "sigmaos-elsewhen"
 kind = "component"
 license = "GPL-3.0-or-later"
