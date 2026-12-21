@@ -1,6 +1,6 @@
 # SigmaOS-elsewhen Component Wiki
 
-SigmaOS SigmaOS-elsewhen component
+A world clock for the SigmaOS shell: a globe in the bar that opens a panel of
 
 ## Overview
 
