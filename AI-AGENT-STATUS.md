@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-elsewhen
 - **Description:** > Forked from SigmaOS/elsewhen (MIT). See `SIGMAOS_FORK.md`
-- **Implementation:** Rust crate — 1 source file(s), ~50 LOC
+- **Implementation:** Rust — 1 source file(s), ~50 LOC + 6 shell script(s), ~424 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: fix broken See-Also links to nonexistent repos (2026-12-21)
