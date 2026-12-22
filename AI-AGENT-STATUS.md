@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 1 source file(s), ~50 LOC + 6 shell script(s), ~424 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: ignore cargo target/ build directory (2026-12-22)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** docs: sync component contract and agent status (2026-12-22)
+- **Working tree:** clean
 
 ## Connection status
 
