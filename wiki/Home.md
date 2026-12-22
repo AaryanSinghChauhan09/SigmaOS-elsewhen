@@ -2,7 +2,7 @@
 
 ## Overview
 
-`SigmaOS-elsewhen` — A world clock for the SigmaOS shell: a globe in the bar that opens a panel of. It follows the fleet-wide
+`SigmaOS-elsewhen` — World clock for the SigmaOS shell — bar globe opening a panel of per-city clocks. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

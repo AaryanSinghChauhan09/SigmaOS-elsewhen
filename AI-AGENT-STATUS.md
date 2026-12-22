@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-elsewhen
-- **Description:** A world clock for the SigmaOS shell: a globe in the bar that opens a panel of
+- **Description:** World clock for the SigmaOS shell — bar globe opening a panel of per-city clocks
 - **Implementation:** Rust — 1 source file(s), ~50 LOC + 6 shell script(s), ~424 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 2

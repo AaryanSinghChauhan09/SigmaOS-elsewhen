@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Elsewhen component for SigmaOS
+- **Description:** World clock for the SigmaOS shell — bar globe opening a panel of per-city clocks
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `elsewhen` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
