@@ -1,5 +1,5 @@
 [component]
-name = "elsewhen"
+name = "SigmaOS-elsewhen"
 description = "World clock for the SigmaOS shell — bar globe opening a panel of per-city clocks"
 id = "sigmaos-elsewhen"
 kind = "component"
