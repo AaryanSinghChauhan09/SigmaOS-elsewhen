@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-elsewhen (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-elsewhen (sigmaos, Python).
 ---
 
 # SigmaOS-elsewhen — Debian & Linux Mint Parity Skill
